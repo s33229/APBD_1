@@ -2,6 +2,11 @@ class Calculator
 {
     double result;
 
+    public enum Action
+    {
+        ADD='+', SUBTRACT='-', MULTIPLY='*', DIVIDE='/'
+    }
+
     public Calculator Add(double x)
     {
         result += x;
