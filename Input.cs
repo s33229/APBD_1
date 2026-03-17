@@ -13,4 +13,11 @@ class Input
 
         return (Calculator.Action) operation;
     }
+
+    public static double GetNumber(string line)
+    {
+        string number = line.Remove(0, 1);
+
+        return double.Parse(number);
+    }
 }
