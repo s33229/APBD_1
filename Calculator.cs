@@ -32,6 +32,12 @@ class Calculator
         return this;
     }
 
+    public Calculator Modulo(double x)
+    {
+        result %= x;
+        return this;
+    }
+
     public double GetResult()
     {
         return result;
