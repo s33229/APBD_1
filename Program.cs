@@ -20,6 +20,9 @@ while (true)
         case Calculator.Action.DIVIDE:
             calculator.Divide(Input.GetNumber(line));
             break;
+        case Calculator.Action.MODULO:
+            calculator.Modulo(Input.GetNumber(line));
+            break;
     }
 
 }
