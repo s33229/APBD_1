@@ -38,6 +38,12 @@ class Calculator
         return this;
     }
 
+    public Calculator Power(double x)
+    {
+        result = Math.Pow(result, x);
+        return this;
+    }
+
     public double GetResult()
     {
         return result;
