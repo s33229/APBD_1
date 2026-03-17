@@ -23,6 +23,9 @@ while (true)
         case Calculator.Action.MODULO:
             calculator.Modulo(Input.GetNumber(line));
             break;
+        case Calculator.Action.POWER:
+            calculator.Power(Input.GetNumber(line));
+            break;
     }
 
 }
