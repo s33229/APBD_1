@@ -15,6 +15,12 @@ class Calculator
         return this;
     }
 
+    public Calculator Multiply(double x)
+    {
+        result *= x;
+        return this;
+    }
+
     public double GetResult()
     {
         return result;
