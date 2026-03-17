@@ -4,7 +4,7 @@ class Calculator
 
     public enum Action
     {
-        ADD='+', SUBTRACT='-', MULTIPLY='*', DIVIDE='/'
+        ADD='+', SUBTRACT='-', MULTIPLY='*', DIVIDE='/', MODULO='%', POWER='^'
     }
 
     public Calculator Add(double x)
