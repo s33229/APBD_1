@@ -2,7 +2,7 @@
 
 while (true)
 {
-    Console.Write(">> " + calculator.GetResult());
+    Console.Write("::>> " + calculator.GetResult());
 
     string? line = Console.ReadLine() ?? throw new Exception("Invalid Input");
 
